@@ -1,0 +1,111 @@
+:root {
+    --line-color: #FFDAB9;
+    --brown-color: #4B2E05;
+    --padding-content: 20px;
+}
+
+body {
+    background-color: black;
+    font-family: sans-serif;
+}
+
+.container {
+    margin: auto;
+    max-width: 485px;
+}
+
+.resume-header {
+    display: flex;
+    align-items: center;
+    background-color: var(--brown-color);
+    color: var(--line-color);
+    height: 130px;
+    margin-top: 0px;
+}
+
+.resume-header-picture {
+    width: 195px;
+    height: 125px;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 30px;
+    border: 5px solid #F3E5AB;
+    z-index: 99;
+}
+
+h1, h2, h3, p, ul {
+    margin: 0px;
+}
+
+h1, h2{
+    margin: 0;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+h3 {
+    text-transform: uppercase;
+    text-align: center;
+    margin: 15px 0;
+}
+
+a {
+    color: inherit;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.table {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: center;
+}
+
+.resume-content{
+    display: flex;
+    font-weight: 300;
+}
+
+.resume-content-left{
+    background-color: var(--brown-color);
+    color: var(--line-color);
+    padding: var(--padding-content);
+}
+
+.resume-content-right {
+    background-color: var(--line-color);
+    padding: var(--padding-content);
+}
+
+resume-exp-p {
+    margin-top: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    .resume-header-picture {
+        width: 100px;
+        height: 100px;
+        border-width: 5px;
+    }
+    .resume-content{
+        flex-direction:column;
+    }
+
+    h1 {
+        font-size: 1.75em;
+    }
+    h2 {
+        font-size: 1.25em;
+    }
+}
